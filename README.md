@@ -64,4 +64,5 @@ list depending on what your company is doing this can be anything.
 |---|---|---|---|---|
 | ARK Electronics| OEM focused on designing and manufacturing drone electronics in the USA. | PX4/Pixhawk/MAVLink/MAVSDK | https://arkelectron.com | Silver |
 | TeamSense AI | Engineering group focused on adding autonomous capability to drones, interested in industrial/maritime logistics | PX4/MAVLink/MAVSDK/ROS | www.teamsense.dev | None |
+| SPRTK | Swiss engineering company that designs, prototypes and manufactures custom drones | PX4/Pixhawk/MAVLink/QGC | https://sprtk.com | None |
 
